@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeuFome Lanches | Lanches artesanais, pastéis e tapiocas</title>
+  <meta name="description" content="DeuFome Lanches: lanches artesanais, pastéis crocantes e tapiocas recheadas. Delivery e retirada de terça a domingo, das 18h às 23h.">
+  <meta name="theme-color" content="#D9232E">
+  <meta property="og:title" content="DeuFome Lanches">
+  <meta property="og:description" content="Bateu a fome? Peça um DeuFome caseiro! Lanches, pastéis e tapiocas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/logo.png">
+  <link rel="icon" href="img/logo .png">
+
+  <!-- Fontes: Poppins (títulos) + Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER FIXO ============ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="DeuFome Lanches - ir para o início">
+        <img src="img/logo .png" alt="Logo DeuFome Lanches" class="logo__img" width="56" height="40">
+        <span class="logo__text">Deu<span>Fome</span> <small>Lanches</small></span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <div class="nav__actions">
+          <button type="button" class="btn btn--ghost btn--sm" id="btnShare" aria-label="Compartilhar o site da DeuFome Lanches">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            Compartilhar
+          </button>
+          <a class="btn btn--primary btn--sm" href="https://pedido.anota.ai/loja/deufome-lanches-2?f=msa" target="_blank" rel="noopener" aria-label="Pedir agora no cardápio digital Anota AI">Pedir Agora</a>
+        </div>
+      </nav>
+
+      <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="status" id="statusBadge" role="status" aria-live="polite">Verificando horário…</span>
+          <h1 id="hero-title">Bateu a fome? <em>Pede um DeuFome!</em></h1>
+          <p class="hero__sub">Lanches artesanais, pastéis crocantes e tapiocas recheadas, feitos na hora e entregues quentinhos. Peça por delivery ou retire no balcão.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="https://pedido.anota.ai/loja/deufome-lanches-2?f=msa" target="_blank" rel="noopener" aria-label="Fazer pedido no cardápio digital Anota AI">Fazer Pedido no Cardápio</a>
+            <a class="btn btn--whats btn--lg" href="https://wa.me/5565999373406?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DeuFome%20Lanches." target="_blank" rel="noopener" aria-label="Chamar a DeuFome Lanches no WhatsApp">Chamar no WhatsApp</a>
+          </div>
+          
+        </div>
+        <div class="hero__media">
+          <img src="img/df caseiro png.png" alt="Hambúrguer caseiro com ovo, queijo, tomate e alface da DeuFome Lanches" width="560" height="560" fetchpriority="high" data-fallback="🍔">
+          <span class="hero__badge" aria-hidden="true">Feito na hora</span>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- ============ CARDÁPIO ============ -->
+    <section class="section" id="cardapio" aria-labelledby="cardapio-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 id="cardapio-title">Destaques do Cardápio</h2>
+          <p>Escolha uma categoria e veja o que está saindo da chapa.</p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+          <button type="button" role="tab" class="tab is-active" aria-selected="true" data-filter="todos">Todos</button>
+
+        </div>
+
+        <div class="grid" id="menuGrid">
+          <!-- LANCHES -->
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/FILE BAGUNÇA .png" alt="Lanche Filébagunça com tiras de filé, bacon, ovo, queijo e alface" loading="lazy" width="400" height="400" data-fallback="🥩"><span class="badge badge--red">Mais Pedido</span></div>
+            <div class="card__body">
+              <h3>Filébagunça</h3>
+              <p>Pão macio, tiras de filé grelhadas, bacon crocante, ovo, queijo derretido, tomate e alface fresquinha.</p>
+              <a class="btn btn--primary btn--block" href="https://anota.ai?utm_source=landing_page&utm_medium=card_filebagunca" target="_blank" rel="noopener" aria-label="Pedir Filébagunça no Anota AI">Pedir no Anota AI</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/x bacon.png" alt="Lanche X-Bacon com bacon, frango, calabresa, ovo, queijo e alface" loading="lazy" width="400" height="400" data-fallback="🥓"><span class="badge badge--gold">Feito na Hora</span></div>
+            <div class="card__body">
+              <h3>X-Bacon</h3>
+              <p>Bacon, frango desfiado, calabresa, ovo e muito queijo derretido no pão artesanal, com tomate e alface.</p>
+              <a class="btn btn--primary btn--block" href="https://anota.ai?utm_source=landing_page&utm_medium=card_xbacon" target="_blank" rel="noopener" aria-label="Pedir X-Bacon no Anota AI">Pedir no Anota AI</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/df caseiro png.png" alt="DeuFome Caseiro com hambúrguer, queijo, ovo, tomate e alface" loading="lazy" width="400" height="400" data-fallback="🍔"><span class="badge badge--gold">Feito na Hora</span></div>
+            <div class="card__body">
+              <h3>DeuFome Caseiro</h3>
+              <p>Hambúrguer artesanal, queijo, ovo frito, tomate e alface no pão macio. O clássico que mata a fome.</p>
+              <a class="btn btn--primary btn--block" href="https://anota.ai?utm_source=landing_page&utm_medium=card_deufome_caseiro" target="_blank" rel="noopener" aria-label="Pedir DeuFome Caseiro no Anota AI">Pedir no Anota AI</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ PROVA SOCIAL + INSTAGRAM ============ -->
+    <section class="section" aria-labelledby="social-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 id="social-title">Quem pediu, aprovou</h2>
+          <p>Depoimentos de clientes que já mataram a fome com a gente.</p>
+        </header>
+        <div class="reviews">
+          <figure class="review">
+            <div class="stars" role="img" aria-label="Avaliação: 5 estrelas">★★★★★</div>
+            <blockquote>Lanche enorme, bem recheado e chegou quentinho. O Filébagunça é sensacional!</blockquote>
+            <figcaption>— Cliente satisfeito</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="Avaliação: 5 estrelas">★★★★★</div>
+            <blockquote>Pastel bem crocante e a retirada no balcão foi super rápida. Recomendo!</blockquote>
+            <figcaption>— Cliente satisfeito</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="Avaliação: 5 estrelas">★★★★★</div>
+            <blockquote>Atendimento ótimo e sabor de comida caseira. Já virou o lanche da família.</blockquote>
+            <figcaption>— Cliente satisfeito</figcaption>
+          </figure>
+        </div>
+        <p class="note">* Depoimentos ilustrativos. Substitua por avaliações reais dos seus clientes.</p>
+
+        <div class="insta">
+          <div>
+            <h3>Siga <span>@deufomeoficiall</span> no Instagram</h3>
+            <p>Novidades, promoções e bastidores da chapa.</p>
+          </div>
+          <a class="btn btn--insta btn--lg" href="https://instagram.com/deufomeoficiall" target="_blank" rel="noopener" aria-label="Abrir o Instagram @deufomeoficiall">Seguir no Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section class="section section--soft" id="localizacao" aria-labelledby="loc-title">
+      <div class="container loc">
+        <div class="loc__info">
+          <h2 id="loc-title">Onde estamos</h2>
+          <p class="loc__hours"><strong>Horário de atendimento</strong><br>Terça a Domingo, das 18:00 às 23:00<br><span>Fechado às segundas-feiras</span></p>
+          <p>Peça por delivery ou retire no balcão. Toque no botão para traçar a rota até a DeuFome.</p>
+          <a class="btn btn--primary btn--lg" href="https://www.google.com/maps/dir/?api=1&destination=-15.648165,-56.051651" target="_blank" rel="noopener" aria-label="Traçar rota até a DeuFome Lanches no Google Maps">Traçar rota</a>
+        </div>
+        <div class="loc__map">
+<iframe src="https://www.google.com/maps/embed?pb=!4v1796127346820!6m8!1m7!1seLBVarHy_ej-oLZMC3XksA!2m2!1d-15.64821916868355!2d-56.04715399643611!3f70.8984280429421!4f-8.90112037812115!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer" id="contato">
+    <div class="container footer__grid">
+      <div>
+        <img src="img/logo .png" alt="Logo DeuFome Lanches" class="footer__logo" width="160" height="112" loading="lazy">
+        <p>Lanches artesanais, pastéis crocantes e tapiocas recheadas, feitos na hora para matar a sua fome.</p>
+      </div>
+      <div>
+        <h3>Horário</h3>
+        <p>Terça a Domingo<br>18:00 às 23:00<br><small>Fechado às segundas</small></p>
+      </div>
+      <div>
+        <h3>Links rápidos</h3>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Fale com a gente</h3>
+        <div class="footer__btns">
+          <a class="btn btn--whats btn--sm" href="https://wa.me/5565999373406" target="_blank" rel="noopener" aria-label="WhatsApp (65) 99937-3406">WhatsApp</a>
+          <a class="btn btn--insta btn--sm" href="https://instagram.com/deufomeoficiall" target="_blank" rel="noopener" aria-label="Instagram @deufomeoficiall">Instagram</a>
+          <a class="btn btn--primary btn--sm" href="https://pedido.anota.ai/loja/deufome-lanches-2?f=msa" target="_blank" rel="noopener" aria-label="Cardápio digital no Anota AI">Cardápio Digital</a>
+        </div>
+        <p class="footer__tel">(65) 99937-3406</p>
+      </div>
+    </div>
+    <div class="footer__bottom">© <span id="ano">2026</span> DeuFome Lanches. Todos os direitos reservados.</div>
+  </footer>
+
+  <!-- ============ BOTÕES FLUTUANTES ============ -->
+  <div class="fabs">
+    <a class="fab fab--whats" href="https://wa.me/5565999373406?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DeuFome%20Lanches." target="_blank" rel="noopener" aria-label="Tirar dúvida no WhatsApp">
+      <span class="fab__tip">Tirar dúvida no Zap</span>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200z"/></svg>
+    </a>
+    <a class="fab fab--order" href="https://pedido.anota.ai/loja/deufome-lanches-2?f=msa" target="_blank" rel="noopener" aria-label="Pedir agora no Anota AI">
+      <span class="fab__tip">Pedir Agora</span>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    </a>
+  </div>
+
+  <!-- ============ WIDGET DE ACESSIBILIDADE ============ -->
+  <div class="a11y" id="a11y">
+    <button type="button" class="a11y__toggle" id="a11yToggle" aria-label="Abrir opções de acessibilidade" aria-expanded="false" aria-controls="a11yPanel">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M19 8H5v2h5v4l-2 7h2l2-6 2 6h2l-2-7v-4h5z"/></svg>
+    </button>
+    <div class="a11y__panel" id="a11yPanel" role="dialog" aria-label="Painel de acessibilidade" hidden>
+      <strong>Acessibilidade</strong>
+      <div class="a11y__row">
+        <button type="button" id="fontMinus" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="fontPlus" aria-label="Aumentar tamanho da fonte">A+</button>
+      </div>
+      <button type="button" id="contrastBtn" aria-pressed="false" aria-label="Ativar ou desativar modo alto contraste">Alto contraste</button>
+      <button type="button" id="resetBtn" aria-label="Resetar configurações de acessibilidade">Resetar</button>
+    </div>
+  </div>
+
+  <!-- ============ VLIBRAS (Governo Federal) ============ -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+  <style>
+    /* =========================================================
+   DeuFome Lanches - Estilos
+   ========================================================= */
+
+/* ---------- Variáveis ---------- */
+:root {
+  --red: #D9232E;
+  --red-dark: #B01B25;
+  --orange: #F25C05;
+  --gold: #F2B705;
+  --bg: #FFFDF9;
+  --bg-soft: #FFF3E0;
+  --ink: #1E1E1E;
+  --ink-soft: #4A4A4A;
+  --dark: #18181B;
+  --white: #fff;
+  --whats: #25D366;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, .12);
+  --font-title: 'Poppins', 'Montserrat', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --header-h: 72px;
+}
+
+/* ---------- Reset / base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 12px); font-size: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+ul { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--font-title); line-height: 1.15; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); font-weight: 800; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.5rem); font-weight: 800; }
+h3 { font-size: 1.2rem; font-weight: 700; }
+p { margin: 0 0 1em; }
+
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+
+.container { width: min(1160px, 92%); margin-inline: auto; }
+.center { text-align: center; margin-top: 2.5rem; }
+
+.skip-link {
+  position: absolute; left: -999px; top: 0; z-index: 2000;
+  background: var(--ink); color: #fff; padding: .75rem 1rem;
+}
+.skip-link:focus { left: 8px; top: 8px; }
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  font: 700 1rem var(--font-title);
+  padding: .8rem 1.4rem; border-radius: 999px; border: 2px solid transparent;
+  text-decoration: none; cursor: pointer; transition: transform .15s, box-shadow .15s, background .15s;
+}
+.btn:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.btn--sm { padding: .55rem 1rem; font-size: .9rem; }
+.btn--lg { padding: 1rem 1.8rem; font-size: 1.05rem; }
+.btn--block { width: 100%; }
+.btn--primary { background: var(--red); color: #fff; }          /* contraste 5.0:1 */
+.btn--primary:hover { background: var(--red-dark); }
+.btn--whats { background: #0B6B3A; color: #fff; }               /* verde escuro p/ contraste AA */
+.btn--whats:hover { background: #09562F; }
+.btn--insta { background: #8A2BE2; background: linear-gradient(45deg, #7A1FA2, #C2185B); color: #fff; }
+.btn--ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+.btn--ghost:hover { background: var(--ink); color: #fff; }
+
+/* ---------- Header ---------- */
+.header {
+  position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 1000;
+  background: rgba(255, 253, 249, .95); backdrop-filter: blur(8px);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, .08);
+}
+.header__inner { display: flex; align-items: center; justify-content: space-between; height: 100%; gap: 1rem; }
+.logo { display: flex; align-items: center; gap: .6rem; text-decoration: none; }
+.logo__img { height: 44px; width: auto; }
+.logo__text { font: 800 1.25rem var(--font-title); color: var(--red); line-height: 1; }
+.logo__text span { color: var(--orange); }
+.logo__text small { display: block; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); margin-top: 2px; }
+
+.nav { display: flex; align-items: center; gap: 1.5rem; }
+.nav__list { display: flex; gap: 1.25rem; }
+.nav__list a { text-decoration: none; font-weight: 600; font-size: .95rem; padding: .3rem 0; border-bottom: 2px solid transparent; }
+.nav__list a:hover { border-color: var(--orange); }
+.nav__actions { display: flex; gap: .6rem; align-items: center; }
+
+.burger { display: none; width: 46px; height: 46px; background: none; border: 0; cursor: pointer; flex-direction: column; justify-content: center; gap: 6px; align-items: center; }
+.burger span { width: 26px; height: 3px; background: var(--ink); border-radius: 2px; transition: transform .25s, opacity .25s; }
+.burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
+.burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+.burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: calc(var(--header-h) + 3rem) 0 4rem;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(242, 183, 5, .35), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(242, 92, 5, .18), transparent 40%),
+    var(--bg);
+}
+.hero__inner { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: center; }
+.hero h1 em { font-style: normal; color: var(--red); display: block; }
+.hero__sub { font-size: 1.15rem; color: var(--ink-soft); max-width: 52ch; }
+.hero__cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.5rem 0; }
+.hero__chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.hero__chips li { background: #fff; border: 2px solid var(--gold); padding: .3rem .9rem; border-radius: 999px; font-weight: 600; }
+.hero__media { position: relative; }
+.hero__media img {
+  border-radius: 28px; box-shadow: var(--shadow); width: 100%; aspect-ratio: 1; object-fit: cover;
+  transform: rotate(2deg); border: 6px solid var(--gold);
+}
+.hero__badge {
+  position: absolute; left: -10px; bottom: 24px; background: var(--gold); color: var(--ink);
+  font: 800 .95rem var(--font-title); padding: .6rem 1.1rem; border-radius: 999px; box-shadow: var(--shadow);
+  transform: rotate(-4deg);
+}
+
+/* Status aberto/fechado */
+.status {
+  display: inline-flex; align-items: center; gap: .5rem; padding: .5rem 1rem; border-radius: 999px;
+  font-weight: 700; font-size: .95rem; margin-bottom: 1.2rem; background: #fff; border: 2px solid #ddd;
+}
+.status.is-open { background: #DFF7E6; color: #0B4F2A; border-color: #1FA855; animation: pulse 2s infinite; }
+.status.is-closed { background: #FFE9E6; color: #8A1118; border-color: var(--red); }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(31, 168, 85, .5); }
+  70% { box-shadow: 0 0 0 14px rgba(31, 168, 85, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(31, 168, 85, 0); }
+}
+
+/* ---------- Combo ---------- */
+.combo { background: var(--dark); color: #fff; padding: 3rem 0; position: relative; overflow: hidden; }
+.combo::before {
+  content: ""; position: absolute; inset: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(217, 35, 46, .5), transparent 55%);
+}
+.combo__inner { position: relative; display: grid; grid-template-columns: 320px 1fr; gap: 2.5rem; align-items: center; }
+.combo__media img { border-radius: 24px; border: 5px solid var(--gold); box-shadow: var(--shadow); aspect-ratio: 1; object-fit: cover; width: 100%; }
+.combo p { color: #E8E8E8; font-size: 1.1rem; max-width: 56ch; }
+.combo h2 { color: var(--gold); }
+
+/* ---------- Seções ---------- */
+.section { padding: 4.5rem 0; }
+.section--dark { background: var(--dark); color: #fff; }
+.section--soft { background: var(--bg-soft); }
+.section__head { text-align: center; max-width: 640px; margin: 0 auto 2.2rem; }
+.section__head p { color: var(--ink-soft); }
+.section--dark .section__head p { color: #D6D6D6; }
+
+/* Badges */
+.badge { display: inline-block; font: 700 .78rem var(--font-title); padding: .35rem .8rem; border-radius: 999px; }
+.badge--red { background: var(--red); color: #fff; }
+.badge--gold { background: var(--gold); color: var(--ink); }
+.card__img .badge { position: absolute; top: 12px; left: 12px; box-shadow: 0 4px 10px rgba(0, 0, 0, .25); }
+
+/* ---------- Abas e cards ---------- */
+.tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-bottom: 2rem; }
+.tab {
+  font: 700 .95rem var(--font-title); padding: .6rem 1.3rem; border-radius: 999px; cursor: pointer;
+  background: #fff; color: var(--ink); border: 2px solid var(--ink);
+}
+.tab:hover { background: var(--bg-soft); }
+.tab.is-active { background: var(--red); border-color: var(--red); color: #fff; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+.card { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 6px 20px rgba(0, 0, 0, .08); display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; animation: fadeUp .35s ease both; }
+.card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+.card[hidden] { display: none; }
+.card__img { position: relative; aspect-ratio: 1; background: var(--dark); overflow: hidden; }
+.card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+.card:hover .card__img img { transform: scale(1.05); }
+.card__body { padding: 1.2rem; display: flex; flex-direction: column; flex: 1; }
+.card__body p { color: var(--ink-soft); font-size: .95rem; flex: 1; }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+
+/* Fallback de imagem ausente */
+.img-fallback { display: grid; place-items: center; font-size: 4rem; background: linear-gradient(135deg, var(--orange), var(--red)); color: #fff; width: 100%; height: 100%; aspect-ratio: 1; border-radius: inherit; }
+
+/* ---------- Diferenciais ---------- */
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+.feature { background: #26262B; border: 1px solid #3A3A40; border-radius: var(--radius); padding: 2rem 1.5rem; text-align: center; }
+.feature__icon { font-size: 2.8rem; display: block; margin-bottom: .6rem; }
+.feature p { color: #D6D6D6; margin: 0; }
+
+/* ---------- Avaliações / Instagram ---------- */
+.reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+.review { margin: 0; background: #fff; border-radius: var(--radius); padding: 1.6rem; box-shadow: 0 6px 20px rgba(0, 0, 0, .08); border-top: 5px solid var(--gold); }
+.stars { color: #B98500; font-size: 1.4rem; letter-spacing: 3px; } /* dourado escuro p/ contraste */
+.review blockquote { margin: .6rem 0; font-style: italic; }
+.review figcaption { font-weight: 600; color: var(--ink-soft); font-size: .9rem; }
+.note { text-align: center; font-size: .8rem; color: var(--ink-soft); margin-top: 1rem; }
+.insta {
+  margin-top: 2.5rem; padding: 2rem; border-radius: 24px; color: #fff;
+  background: linear-gradient(45deg, #5B1A8A, #B3135A, #D9461B);
+  display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between;
+}
+.insta h3 { font-size: 1.5rem; margin: 0 0 .3rem; }
+.insta h3 span { color: var(--gold); }
+.insta p { margin: 0; }
+.insta .btn--insta { background: #fff; color: #7A1FA2; }
+
+/* ---------- Localização ---------- */
+.loc { display: grid; grid-template-columns: 1fr 1.3fr; gap: 2.5rem; align-items: center; }
+.loc__hours { background: #fff; border-left: 6px solid var(--red); padding: 1rem 1.2rem; border-radius: 12px; }
+.loc__hours span { color: var(--red-dark); font-weight: 600; }
+.loc__map { border-radius: 24px; overflow: hidden; box-shadow: var(--shadow); border: 4px solid #fff; }
+.loc__map iframe { width: 100%; height: 420px; display: block; }
+
+/* ---------- Footer ---------- */
+.footer { background: var(--dark); color: #E6E6E6; padding-top: 3.5rem; }
+.footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.4fr; gap: 2rem; }
+.footer h3 { color: var(--gold); font-size: 1.05rem; }
+.footer li { margin-bottom: .4rem; }
+.footer a { text-decoration: none; }
+.footer li a:hover { color: var(--gold); text-decoration: underline; }
+.footer__logo { width: 150px; margin-bottom: .8rem; }
+.footer__btns { display: flex; flex-wrap: wrap; gap: .5rem; }
+.footer__tel { margin-top: .8rem; font-weight: 600; }
+.footer__bottom { margin-top: 2.5rem; padding: 1.2rem; text-align: center; border-top: 1px solid #333; font-size: .85rem; color: #BDBDBD; }
+
+/* ---------- Botões flutuantes ---------- */
+.fabs { position: fixed; right: 16px; bottom: 16px; z-index: 900; display: flex; flex-direction: column; gap: 14px; align-items: flex-end; }
+.fab {
+  position: relative; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center;
+  color: #fff; box-shadow: 0 8px 20px rgba(0, 0, 0, .3); text-decoration: none; transition: transform .2s;
+}
+.fab:hover { transform: scale(1.08); }
+.fab--whats { background: #25D366; color: #0B3D1F; } /* ícone escuro sobre verde oficial */
+.fab--order { background: var(--red); animation: fabPulse 2.2s infinite; }
+@keyframes fabPulse {
+  0%, 100% { box-shadow: 0 8px 20px rgba(0, 0, 0, .3), 0 0 0 0 rgba(217, 35, 46, .55); }
+  50% { box-shadow: 0 8px 20px rgba(0, 0, 0, .3), 0 0 0 14px rgba(217, 35, 46, 0); }
+}
+.fab__tip {
+  position: absolute; right: 70px; top: 50%; transform: translateY(-50%); white-space: nowrap;
+  background: var(--ink); color: #fff; font: 600 .85rem var(--font-body); padding: .4rem .8rem; border-radius: 8px;
+  opacity: 0; pointer-events: none; transition: opacity .2s;
+}
+.fab:hover .fab__tip, .fab:focus-visible .fab__tip { opacity: 1; }
+
+/* ---------- Acessibilidade (widget) ---------- */
+.a11y { position: fixed; left: 16px; bottom: 16px; z-index: 950; }
+.a11y__toggle {
+  width: 46px; height: 46px; border-radius: 50%; border: 2px solid #fff; background: #1E3A8A; color: #fff;
+  display: grid; place-items: center; cursor: pointer; box-shadow: 0 6px 16px rgba(0, 0, 0, .3);
+}
+.a11y__panel {
+  position: absolute; bottom: 58px; left: 0; width: 210px; background: #fff; color: var(--ink);
+  border-radius: 14px; padding: 1rem; box-shadow: var(--shadow); border: 2px solid #1E3A8A;
+  display: flex; flex-direction: column; gap: .6rem;
+}
+.a11y__panel[hidden] { display: none; }
+.a11y__row { display: flex; gap: .5rem; }
+.a11y__panel button { flex: 1; padding: .55rem; border-radius: 8px; border: 2px solid #1E3A8A; background: #fff; color: #1E3A8A; font: 700 .9rem var(--font-body); cursor: pointer; }
+.a11y__panel button:hover, .a11y__panel button[aria-pressed="true"] { background: #1E3A8A; color: #fff; }
+
+/* ---------- Modo alto contraste ---------- */
+body.high-contrast { background: #000; color: #fff; }
+body.high-contrast .header, body.high-contrast .section, body.high-contrast .section--soft,
+body.high-contrast .hero, body.high-contrast .combo, body.high-contrast .footer { background: #000; color: #fff; }
+body.high-contrast .card, body.high-contrast .review, body.high-contrast .feature,
+body.high-contrast .loc__hours, body.high-contrast .tab, body.high-contrast .hero__chips li { background: #000; color: #fff; border: 2px solid #fff; }
+body.high-contrast p, body.high-contrast .card__body p, body.high-contrast .hero__sub,
+body.high-contrast .section__head p, body.high-contrast .review figcaption, body.high-contrast .note { color: #fff; }
+body.high-contrast a:not(.btn) { color: #FFEB3B; }
+body.high-contrast .btn--primary, body.high-contrast .btn--whats, body.high-contrast .btn--insta { background: #FFEB3B; color: #000; border-color: #fff; }
+body.high-contrast .btn--ghost { color: #fff; border-color: #fff; }
+body.high-contrast .tab.is-active { background: #FFEB3B; color: #000; }
+body.high-contrast .logo__text, body.high-contrast .logo__text small, body.high-contrast .hero h1 em { color: #FFEB3B; }
+body.high-contrast .stars { color: #FFEB3B; }
+body.high-contrast .burger span { background: #fff; }
+body.high-contrast .nav { background: #000; }
+body.high-contrast :focus-visible { outline-color: #FFEB3B; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 960px) {
+  .hero__inner, .loc { grid-template-columns: 1fr; }
+  .hero__media { max-width: 460px; margin-inline: auto; }
+  .combo__inner { grid-template-columns: 1fr; text-align: center; }
+  .combo__media { max-width: 260px; margin-inline: auto; }
+  .combo p { margin-inline: auto; }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 860px) {
+  .burger { display: flex; }
+  .nav {
+    position: fixed; top: var(--header-h); left: 0; right: 0; background: var(--bg);
+    flex-direction: column; align-items: stretch; padding: 1.2rem 5%; gap: 1.2rem;
+    box-shadow: 0 14px 20px rgba(0, 0, 0, .12); transform: translateY(-120%); visibility: hidden;
+    transition: transform .3s, visibility .3s; max-height: calc(100vh - var(--header-h)); overflow-y: auto;
+  }
+  .nav.is-open { transform: none; visibility: visible; }
+  .nav__list { flex-direction: column; gap: .2rem; }
+  .nav__list a { display: block; padding: .8rem 0; font-size: 1.05rem; border-bottom: 1px solid #eee; }
+  .nav__actions { flex-direction: column; align-items: stretch; }
+  .nav__actions .btn { width: 100%; }
+}
+
+@media (max-width: 560px) {
+  .section { padding: 3.2rem 0; }
+  .hero__cta .btn { width: 100%; }
+  .footer__grid { grid-template-columns: 1fr; }
+  .fab { width: 52px; height: 52px; }
+  .fab__tip { display: none; }
+  .fabs { right: 12px; bottom: 12px; gap: 10px; }
+  .a11y { left: 12px; bottom: 12px; }
+  .footer { padding-bottom: 5rem; } /* espaço para os botões flutuantes */
+  .loc__map iframe { height: 320px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+  </style>
+
+  <script src="script.js">
+
+    /* =========================================================
+   DeuFome Lanches - Scripts (Vanilla JS)
+   ========================================================= */
+(function () {
+  'use strict';
+
+  /* ---------- 1. Status de funcionamento ----------
+     Terça (2) a Domingo (0), das 18:00 às 23:00. Segunda (1) fechado. */
+  var OPEN_HOUR = 18;
+  var CLOSE_HOUR = 23;
+
+  function updateStatus() {
+    var badge = document.getElementById('statusBadge');
+    if (!badge) return;
+    var now = new Date();
+    var day = now.getDay();
+    var hour = now.getHours() + now.getMinutes() / 60;
+    var isOpen = day !== 1 && hour >= OPEN_HOUR && hour < CLOSE_HOUR;
+
+    badge.classList.toggle('is-open', isOpen);
+    badge.classList.toggle('is-closed', !isOpen);
+    badge.textContent = isOpen
+      ? '🟢 Aberto agora • Peça seu delivery ou retirada'
+      : '🔴 Fechado no momento • Abrimos de Terça a Domingo, das 18h às 23h';
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000); // atualiza a cada minuto
+
+  /* ---------- 2. Menu hambúrguer ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('menu');
+
+  function setMenu(open) {
+    nav.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  }
+  burger.addEventListener('click', function () {
+    setMenu(!nav.classList.contains('is-open'));
+  });
+  nav.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () { setMenu(false); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      setMenu(false);
+      toggleA11y(false);
+    }
+  });
+
+  /* ---------- 3. Compartilhar (Web Share API + fallback) ---------- */
+  var shareBtn = document.getElementById('btnShare');
+  var shareData = {
+    title: 'DeuFome Lanches',
+    text: 'Bateu a fome? Peça na DeuFome Lanches: lanches, pastéis e tapiocas!',
+    url: location.href
+  };
+
+  function copyLink() {
+    function done() {
+      var old = shareBtn.innerHTML;
+      shareBtn.textContent = 'Link copiado!';
+      setTimeout(function () { shareBtn.innerHTML = old; }, 2000);
+    }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(shareData.url).then(done).catch(legacyCopy);
+    } else {
+      legacyCopy();
+    }
+    function legacyCopy() {
+      var t = document.createElement('textarea');
+      t.value = shareData.url;
+      t.style.position = 'fixed';
+      t.style.opacity = '0';
+      document.body.appendChild(t);
+      t.select();
+      try { document.execCommand('copy'); done(); } catch (e) { window.prompt('Copie o link:', shareData.url); }
+      document.body.removeChild(t);
+    }
+  }
+
+  shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share(shareData).catch(function (err) {
+        if (err && err.name !== 'AbortError') copyLink();
+      });
+    } else {
+      copyLink();
+    }
+  });
+
+  /* ---------- 4. Filtro do cardápio (abas) ---------- */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#menuGrid .card');
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      var filter = tab.dataset.filter;
+      tabs.forEach(function (t) {
+        var active = t === tab;
+        t.classList.toggle('is-active', active);
+        t.setAttribute('aria-selected', String(active));
+      });
+      cards.forEach(function (card) {
+        var show = filter === 'todos' || card.dataset.category === filter;
+        card.hidden = !show;
+        if (show) { // reinicia a animação de entrada
+          card.style.animation = 'none';
+          void card.offsetWidth;
+          card.style.animation = '';
+        }
+      });
+    });
+  });
+
+  /* ---------- 5. Fallback para imagens ausentes ---------- */
+  document.querySelectorAll('img[data-fallback]').forEach(function (img) {
+    img.addEventListener('error', function () {
+      var div = document.createElement('div');
+      div.className = 'img-fallback';
+      div.setAttribute('role', 'img');
+      div.setAttribute('aria-label', img.alt);
+      div.textContent = img.dataset.fallback;
+      if (img.parentNode) img.replaceWith(div);
+    }, { once: true });
+  });
+
+  /* ---------- 6. Widget de acessibilidade (localStorage) ---------- */
+  var KEY = 'deufome_a11y';
+  var MIN = 80, MAX = 150, STEP = 10;
+  var state = { font: 100, contrast: false };
+
+  var toggleBtn = document.getElementById('a11yToggle');
+  var panel = document.getElementById('a11yPanel');
+  var contrastBtn = document.getElementById('contrastBtn');
+
+  function load() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(KEY));
+      if (saved) state = { font: saved.font || 100, contrast: !!saved.contrast };
+    } catch (e) { /* localStorage indisponível */ }
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { /* ignora */ }
+  }
+  function apply() {
+    document.documentElement.style.fontSize = state.font + '%';
+    document.body.classList.toggle('high-contrast', state.contrast);
+    contrastBtn.setAttribute('aria-pressed', String(state.contrast));
+  }
+  function toggleA11y(open) {
+    var willOpen = typeof open === 'boolean' ? open : panel.hidden;
+    panel.hidden = !willOpen;
+    toggleBtn.setAttribute('aria-expanded', String(willOpen));
+    toggleBtn.setAttribute('aria-label', willOpen ? 'Fechar opções de acessibilidade' : 'Abrir opções de acessibilidade');
+  }
+
+  toggleBtn.addEventListener('click', function () { toggleA11y(); });
+  document.getElementById('fontPlus').addEventListener('click', function () {
+    state.font = Math.min(MAX, state.font + STEP); apply(); save();
+  });
+  document.getElementById('fontMinus').addEventListener('click', function () {
+    state.font = Math.max(MIN, state.font - STEP); apply(); save();
+  });
+  contrastBtn.addEventListener('click', function () {
+    state.contrast = !state.contrast; apply(); save();
+  });
+  document.getElementById('resetBtn').addEventListener('click', function () {
+    state = { font: 100, contrast: false }; apply();
+    try { localStorage.removeItem(KEY); } catch (e) { /* ignora */ }
+  });
+  document.addEventListener('click', function (e) {
+    if (!panel.hidden && !document.getElementById('a11y').contains(e.target)) toggleA11y(false);
+  });
+
+  load();
+  apply();
+
+  /* ---------- 7. Ano no rodapé ---------- */
+  var ano = document.getElementById('ano');
+  if (ano) ano.textContent = new Date().getFullYear();
+})();
+
+  </script>
+</body>
+</html>
