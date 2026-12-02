@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeuFome Lanches | Lanches artesanais, pastéis e tapiocas</title>
+  <meta name="description" content="DeuFome Lanches: lanches artesanais, pastéis crocantes e tapiocas recheadas. Delivery e retirada de terça a domingo, das 18h às 23h.">
+  <meta name="theme-color" content="#D9232E">
+  <meta property="og:title" content="DeuFome Lanches">
+  <meta property="og:description" content="Bateu a fome? Peça um DeuFome caseiro! Lanches, pastéis e tapiocas.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/logo.png">
+  <link rel="icon" href="img/logo .png">
+
+  <!-- Marca o JS ativo antes da pintura (evita "piscar" nos estados de loading) -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Fontes: Poppins (títulos) + Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============ HEADER FIXO ============ -->
+  <header class="header" id="topo">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="DeuFome Lanches - ir para o início">
+        <img src="img/logo .png" alt="Logo DeuFome Lanches" class="logo__img" width="56" height="40">
+        <span class="logo__text">Deu<span>Fome</span> <small>Lanches</small></span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Navegação principal">
+        <ul class="nav__list">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <div class="nav__actions">
+          <button type="button" class="btn btn--ghost btn--sm" id="btnShare" aria-label="Compartilhar o site da DeuFome Lanches">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            Compartilhar
+          </button>
+          <a class="btn btn--primary btn--sm" href="https://pedroreiiis.github.io/sistem/" target="_blank" rel="noopener" aria-label="Pedir agora no cardápio digital Anota AI">Pedir Agora</a>
+        </div>
+      </nav>
+
+      <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <span class="status is-loading" id="statusBadge" role="status" aria-live="polite">Verificando horário…</span>
+          <h1 id="hero-title">Bateu a f<span class="heat">o</span>me? <em>Pede um DeuFome!</em></h1>
+          <p class="hero__sub">Lanches artesanais, pastéis crocantes e tapiocas recheadas, feitos na hora e entregues quentinhos. Peça por delivery ou retire no balcão.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="https://pedroreiiis.github.io/sistem/" target="_blank" rel="noopener" aria-label="Fazer pedido no cardápio digital Anota AI">Fazer Pedido no Cardápio</a>
+            <a class="btn btn--whats btn--lg" href="https://wa.me/5565999373406?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DeuFome%20Lanches." target="_blank" rel="noopener" aria-label="Chamar a DeuFome Lanches no WhatsApp">Chamar no WhatsApp</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="img/df caseiro png.png" alt="Hambúrguer caseiro com ovo, queijo, tomate e alface da DeuFome Lanches" width="560" height="560" fetchpriority="high" data-fallback="🍔">
+          <span class="hero__badge" aria-hidden="true">Feito na hora</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CARDÁPIO ============ -->
+    <section class="section" id="cardapio" aria-labelledby="cardapio-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 id="cardapio-title">Destaques do Cardápio</h2>
+          <p>Escolha uma categoria e veja o que está saindo da chapa.</p>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+          <button type="button" role="tab" class="tab is-active" aria-selected="true" data-filter="todos">Todos</button>
+        </div>
+
+        <div class="grid" id="menuGrid">
+          <!-- LANCHES -->
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/FILE BAGUNÇA .png" alt="Lanche Filébagunça com tiras de filé, bacon, ovo, queijo e alface" loading="lazy" width="400" height="400" data-fallback="🥩"><span class="badge badge--red">Mais Pedido</span></div>
+            <div class="card__body">
+              <h3>Filébagunça</h3>
+              <p>Pão macio, tiras de filé grelhadas, bacon crocante, ovo, queijo derretido, tomate e alface fresquinha.</p>
+              <a class="btn btn--primary btn--block" href="https://pedroreiiis.github.io/sistem/" target="_blank" rel="noopener" aria-label="Pedir Filébagunça no Anota AI">Pedir Agora</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/x bacon.png" alt="Lanche X-Bacon com bacon, frango, calabresa, ovo, queijo e alface" loading="lazy" width="400" height="400" data-fallback="🥓"><span class="badge badge--gold">Feito na Hora</span></div>
+            <div class="card__body">
+              <h3>X-Bacon</h3>
+              <p>Bacon, frango desfiado, calabresa, ovo e muito queijo derretido no pão artesanal, com tomate e alface.</p>
+              <a class="btn btn--primary btn--block" href="https://pedroreiiis.github.io/sistem/" target="_blank" rel="noopener" aria-label="Pedir X-Bacon no Anota AI">Pedir Agora</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/df caseiro png.png" alt="DeuFome Caseiro com hambúrguer, queijo, ovo, tomate e alface" loading="lazy" width="400" height="400" data-fallback="🍔"><span class="badge badge--gold">Feito na Hora</span></div>
+            <div class="card__body">
+              <h3>DeuFome Caseiro</h3>
+              <p>Hambúrguer artesanal, queijo, ovo frito, tomate e alface no pão macio. O clássico que mata a fome.</p>
+              <a class="btn btn--primary btn--block" href="https://pedroreiiis.github.io/sistem/" target="_blank" rel="noopener" aria-label="Pedir DeuFome Caseiro no Anota AI">Pedir Agora</a>
+            </div>
+          </article>
+
+          <article class="card" data-category="lanches">
+            <div class="card__img"><img src="img/melhor cia.png" alt="DeuFome Caseiro com hambúrguer, queijo, ovo, tomate e alface" loading="lazy" width="400" height="400" data-fallback="🍔"><span class="badge badge--gold">Feito na Hora</span></div>
+            <div class="card__body">
+              <h3>Batata</h3>
+              <p>Porção de Batata Individual</p>
+              <a class="btn btn--primary btn--block" href="https://pedroreiiis.github.io/sistem/" target="_blank" rel="noopener" aria-label="Pedir DeuFome Caseiro no Anota AI">Pedir Agora</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROVA SOCIAL + INSTAGRAM ============ -->
+    <section class="section" aria-labelledby="social-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 id="social-title">Quem pediu, aprovou</h2>
+          <p>Depoimentos de clientes que já mataram a fome com a gente.</p>
+        </header>
+        <div class="reviews">
+          <figure class="review">
+            <div class="stars" role="img" aria-label="Avaliação: 5 estrelas">★★★★★</div>
+            <blockquote>Lanche enorme, bem recheado e chegou quentinho. O Filébagunça é sensacional!</blockquote>
+            <figcaption>— Cliente satisfeito</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="Avaliação: 5 estrelas">★★★★★</div>
+            <blockquote>Pastel bem crocante e a retirada no balcão foi super rápida. Recomendo!</blockquote>
+            <figcaption>— Cliente satisfeito</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="stars" role="img" aria-label="Avaliação: 5 estrelas">★★★★★</div>
+            <blockquote>Atendimento ótimo e sabor de comida caseira. Já virou o lanche da família.</blockquote>
+            <figcaption>— Cliente satisfeito</figcaption>
+          </figure>
+        </div>
+        <p class="note">* Depoimentos ilustrativos. Substitua por avaliações reais dos seus clientes.</p>
+
+        <div class="insta">
+          <div>
+            <h3>Siga <span>@deufomeoficiall</span> no Instagram</h3>
+            <p>Novidades, promoções e bastidores da chapa.</p>
+          </div>
+          <a class="btn btn--insta btn--lg" href="https://instagram.com/deufomeoficiall" target="_blank" rel="noopener" aria-label="Abrir o Instagram @deufomeoficiall">Seguir no Instagram</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCALIZAÇÃO ============ -->
+    <section class="section section--soft" id="localizacao" aria-labelledby="loc-title">
+      <div class="container loc">
+        <div class="loc__info">
+          <h2 id="loc-title">Onde estamos</h2>
+          <p class="loc__hours"><strong>Horário de atendimento</strong><br>Terça a Domingo, das 18:00 às 23:00<br><span>Fechado às segundas-feiras</span></p>
+          <p>Peça por delivery ou retire no balcão. Toque no botão para traçar a rota até a DeuFome.</p>
+          <a class="btn btn--primary btn--lg" href="https://www.google.com/maps/dir/?api=1&destination=-15.648165,-56.051651" target="_blank" rel="noopener" aria-label="Traçar rota até a DeuFome Lanches no Google Maps">Traçar rota</a>
+        </div>
+        <div class="loc__map" id="mapBox">
+          <iframe title="Mapa com a localização da DeuFome Lanches" src="https://www.google.com/maps/embed?pb=!4v1796127346820!6m8!1m7!1seLBVarHy_ej-oLZMC3XksA!2m2!1d-15.64821916868355!2d-56.04715399643611!3f70.8984280429421!4f-8.90112037812115!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer" id="contato">
+    <div class="container footer__grid">
+      <div>
+        <img src="img/logo .png" alt="Logo DeuFome Lanches" class="footer__logo" width="160" height="112" loading="lazy">
+        <p>Lanches artesanais, pastéis crocantes e tapiocas recheadas, feitos na hora para matar a sua fome.</p>
+      </div>
+      <div>
+        <h3>Horário</h3>
+        <p>Terça a Domingo<br>18:00 às 23:00<br><small>Fechado às segundas</small></p>
+      </div>
+      <div>
+        <h3>Links rápidos</h3>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Fale com a gente</h3>
+        <div class="footer__btns">
+          <a class="btn btn--whats btn--sm" href="https://wa.me/5565999373406" target="_blank" rel="noopener" aria-label="WhatsApp (65) 99937-3406">WhatsApp</a>
+          <a class="btn btn--insta btn--sm" href="https://instagram.com/deufomeoficiall" target="_blank" rel="noopener" aria-label="Instagram @deufomeoficiall">Instagram</a>
+          <a class="btn btn--primary btn--sm" href="https://pedido.anota.ai/loja/deufome-lanches-2?f=msa" target="_blank" rel="noopener" aria-label="Cardápio digital no Anota AI">Cardápio Digital</a>
+        </div>
+        <p class="footer__tel"><a class="link-anim" href="tel:+5565999373406" aria-label="Ligar para (65) 99937-3406">(65) 99937-3406</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">© <span id="ano">2026</span> DeuFome Lanches. Todos os direitos reservados.</div>
+  </footer>
+
+  <!-- ============ BOTÕES FLUTUANTES ============ -->
+  <div class="fabs">
+    <a class="fab fab--whats" href="https://wa.me/5565999373406?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20DeuFome%20Lanches." target="_blank" rel="noopener" aria-label="Tirar dúvida no WhatsApp">
+      <span class="fab__tip">Tirar dúvida no Zap</span>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200z"/></svg>
+    </a>
+    <a class="fab fab--order" href="https://pedido.anota.ai/loja/deufome-lanches-2?f=msa" target="_blank" rel="noopener" aria-label="Pedir agora no Anota AI">
+      <span class="fab__tip">Pedir Agora</span>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    </a>
+  </div>
+
+  <!-- ============ WIDGET DE ACESSIBILIDADE ============ -->
+  <div class="a11y" id="a11y">
+    <button type="button" class="a11y__toggle" id="a11yToggle" aria-label="Abrir opções de acessibilidade" aria-expanded="false" aria-controls="a11yPanel">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M19 8H5v2h5v4l-2 7h2l2-6 2 6h2l-2-7v-4h5z"/></svg>
+    </button>
+    <div class="a11y__panel" id="a11yPanel" role="dialog" aria-label="Painel de acessibilidade" hidden>
+      <strong>Acessibilidade</strong>
+      <div class="a11y__row">
+        <button type="button" id="fontMinus" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button type="button" id="fontPlus" aria-label="Aumentar tamanho da fonte">A+</button>
+      </div>
+      <button type="button" id="contrastBtn" aria-pressed="false" aria-label="Ativar ou desativar modo alto contraste">Alto contraste</button>
+      <button type="button" id="resetBtn" aria-label="Resetar configurações de acessibilidade">Resetar</button>
+    </div>
+  </div>
+
+  <!-- ============ VLIBRAS (Governo Federal) ============ -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+  <script src="script.js"></script>
+</body>
+</html>
